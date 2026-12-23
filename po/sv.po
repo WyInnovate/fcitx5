@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-09-25 20:24+0000\n"
+"POT-Creation-Date: 2026-12-21 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:14+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -85,7 +85,7 @@ msgstr ""
 
 #: src/im/keyboard/keyboard.h:92 src/modules/spell/spell.conf.in.in:2
 msgid "Spell"
-msgstr "Stava"
+msgstr "Stavning"
 
 #: src/im/keyboard/keyboard.h:95
 msgid "Type special characters with long press"
@@ -154,8 +154,8 @@ msgstr "Komplettering är tillfälligt aktiverad."
 msgid "Completion is enabled."
 msgstr "Komplettering är aktiverad."
 
-#: src/im/keyboard/keyboard.cpp:725 src/lib/fcitx/instance.cpp:485
-#: src/lib/fcitx/instance.cpp:718 src/lib/fcitx/instance.cpp:897
+#: src/im/keyboard/keyboard.cpp:725 src/lib/fcitx/instance.cpp:509
+#: src/lib/fcitx/instance.cpp:742 src/lib/fcitx/instance.cpp:921
 #: src/modules/notificationitem/notificationitem.cpp:115
 #: src/modules/notificationitem/notificationitem.cpp:128
 #: src/modules/notificationitem/notificationitem.cpp:286
@@ -221,293 +221,293 @@ msgstr "Sista kandidaten"
 msgid "Bottom"
 msgstr "Nederst"
 
-#: src/ui/classic/theme.h:76
+#: src/ui/classic/theme.h:101
 msgid "Input Panel Background"
 msgstr "Bakgrund för inmatningspanelen"
 
-#: src/ui/classic/theme.h:76
+#: src/ui/classic/theme.h:101
 msgid "Input Panel Border"
 msgstr "Kant för inmatningspanelen"
 
-#: src/ui/classic/theme.h:77
+#: src/ui/classic/theme.h:102
 msgid "Input Panel Highlight Candidate Background"
 msgstr "Bakgrund för markerad kandidat i inmatningspanelen"
 
-#: src/ui/classic/theme.h:78
+#: src/ui/classic/theme.h:103
 msgid "Input Panel Highlight Candidate Border"
 msgstr "Kant för markerad kandidat i inmatningspanelen"
 
-#: src/ui/classic/theme.h:78
+#: src/ui/classic/theme.h:103
 msgid "Input Panel Highlight"
 msgstr "Markering i inmatningspanelen"
 
-#: src/ui/classic/theme.h:79
+#: src/ui/classic/theme.h:104
 msgid "Menu Background"
 msgstr "Menybakgrund"
 
-#: src/ui/classic/theme.h:79
+#: src/ui/classic/theme.h:104
 msgid "Menu Border"
 msgstr "Menykanter"
 
-#: src/ui/classic/theme.h:80
+#: src/ui/classic/theme.h:105
 msgid "Menu Selected Item Background"
 msgstr "Bakgrund för markerat menyobjekt"
 
-#: src/ui/classic/theme.h:80
+#: src/ui/classic/theme.h:105
 msgid "Menu Selected Item Border"
 msgstr "Kant för markerat menyobjekt"
 
-#: src/ui/classic/theme.h:81
+#: src/ui/classic/theme.h:106
 msgid "Menu Separator"
 msgstr "Menyavgränsare"
 
-#: src/ui/classic/theme.h:85
+#: src/ui/classic/theme.h:110
 msgid "Margin Left"
 msgstr "Vänstermarginal"
 
-#: src/ui/classic/theme.h:87
+#: src/ui/classic/theme.h:112
 msgid "Margin Right"
 msgstr "Högermarginal"
 
-#: src/ui/classic/theme.h:89
+#: src/ui/classic/theme.h:114
 msgid "Margin Top"
 msgstr "Övermarginal"
 
-#: src/ui/classic/theme.h:91
+#: src/ui/classic/theme.h:116
 msgid "Margin Bottom"
 msgstr "Undermarginal"
 
-#: src/ui/classic/theme.h:96
+#: src/ui/classic/theme.h:121
 msgid "Background Image"
 msgstr "Bakgrundsbild"
 
-#: src/ui/classic/theme.h:100
+#: src/ui/classic/theme.h:125
 msgid "Color"
 msgstr "Färg"
 
-#: src/ui/classic/theme.h:104 src/ui/classic/theme.h:112
+#: src/ui/classic/theme.h:129 src/ui/classic/theme.h:137
 msgid "This option is only effective if image is not set."
 msgstr "Det här alternativet fungerar bara om ingen bild har angetts."
 
-#: src/ui/classic/theme.h:108
+#: src/ui/classic/theme.h:133
 msgid "Border Color"
 msgstr "Kantfärg"
 
-#: src/ui/classic/theme.h:116
+#: src/ui/classic/theme.h:141
 msgid "Border width"
 msgstr "Kantbredd"
 
-#: src/ui/classic/theme.h:120
+#: src/ui/classic/theme.h:145
 msgid "This value should be less than any of margin value."
 msgstr "Det här värdet ska vara mindre än varje marginalvärde."
 
-#: src/ui/classic/theme.h:121
+#: src/ui/classic/theme.h:146
 msgid "Overlay Image"
 msgstr "Överlagringsbild"
 
-#: src/ui/classic/theme.h:123
+#: src/ui/classic/theme.h:148
 msgid "Overlay position"
 msgstr "Överlagringsposition"
 
-#: src/ui/classic/theme.h:124
+#: src/ui/classic/theme.h:149
 msgid "Overlay X offset"
 msgstr "X-förskjutning för överlagring"
 
-#: src/ui/classic/theme.h:125
+#: src/ui/classic/theme.h:150
 msgid "Overlay Y offset"
 msgstr "Y-förskjutning för överlagring"
 
-#: src/ui/classic/theme.h:127
+#: src/ui/classic/theme.h:152
 msgid "Hide overlay if size does not fit"
 msgstr "Dölj överlagring om storleken inte passar"
 
-#: src/ui/classic/theme.h:129
+#: src/ui/classic/theme.h:154
 msgid "Margin"
 msgstr "Marginal"
 
-#: src/ui/classic/theme.h:131
+#: src/ui/classic/theme.h:156
 msgid "Overlay Clip Margin"
 msgstr "Klippmarginal för överlagring"
 
-#: src/ui/classic/theme.h:137
+#: src/ui/classic/theme.h:162
 msgid "Highlight Click Margin"
 msgstr "Klickmarginal för markering"
 
-#: src/ui/classic/theme.h:140
+#: src/ui/classic/theme.h:165
 msgid "Image"
 msgstr "Bild"
 
-#: src/ui/classic/theme.h:142
+#: src/ui/classic/theme.h:167
 msgid "Click Margin"
 msgstr "Klickmarginal"
 
-#: src/ui/classic/theme.h:146 src/ui/classic/theme.h:198
+#: src/ui/classic/theme.h:171 src/ui/classic/theme.h:223
 msgid "Normal text color"
 msgstr "Färg för vanlig text"
 
-#: src/ui/classic/theme.h:149
+#: src/ui/classic/theme.h:174
 msgid "Highlight text color"
 msgstr "Färg för markerad text"
 
-#: src/ui/classic/theme.h:151
+#: src/ui/classic/theme.h:176
 msgid "Highlight Background color"
 msgstr "Bakgrundsfärg för markering"
 
-#: src/ui/classic/theme.h:154
+#: src/ui/classic/theme.h:179
 msgid "Highlight Candidate Text Color"
 msgstr "Textfärg för markerad kandidat"
 
-#: src/ui/classic/theme.h:157
+#: src/ui/classic/theme.h:182
 msgid "Candidate Label Text Size Factor"
 msgstr "Faktor för kandidatetikettens textstorlek"
 
-#: src/ui/classic/theme.h:160
+#: src/ui/classic/theme.h:185
 msgid "Candidate Label Text Color"
 msgstr "Textfärg för kandidatetikett"
 
-#: src/ui/classic/theme.h:163
+#: src/ui/classic/theme.h:188
 msgid "Highlight Candidate Label Text Color"
 msgstr "Textfärg för markerad kandidatetikett"
 
-#: src/ui/classic/theme.h:165
+#: src/ui/classic/theme.h:190
 msgid "Candidate Comment Text Size Factor"
 msgstr "Faktor för kandidatkommentarens textstorlek"
 
-#: src/ui/classic/theme.h:168
+#: src/ui/classic/theme.h:193
 msgid "Candidate Comment Text Color"
 msgstr "Textfärg för kandidatkommentar"
 
-#: src/ui/classic/theme.h:171
+#: src/ui/classic/theme.h:196
 msgid "Highlight Candidate Comment Text Color"
 msgstr "Textfärg för markerad kandidatkommentar"
 
-#: src/ui/classic/theme.h:172 src/ui/classic/theme.h:204
+#: src/ui/classic/theme.h:197 src/ui/classic/theme.h:229
 msgid "Enable Blur on KWin"
 msgstr "Aktivera oskärpa i KWin"
 
-#: src/ui/classic/theme.h:174 src/ui/classic/theme.h:206
+#: src/ui/classic/theme.h:199 src/ui/classic/theme.h:231
 msgid "Blur mask"
 msgstr "Oskärpemask"
 
-#: src/ui/classic/theme.h:175 src/ui/classic/theme.h:207
+#: src/ui/classic/theme.h:200 src/ui/classic/theme.h:232
 msgid "Blur Margin"
 msgstr "Oskärpemarginal"
 
-#: src/ui/classic/theme.h:178
+#: src/ui/classic/theme.h:203
 msgid "Use all horizontal space for highlight when it is vertical list"
 msgstr "Använd hela den horisontella ytan för markering i en lodrät lista"
 
-#: src/ui/classic/theme.h:182
+#: src/ui/classic/theme.h:207
 msgid "Page button vertical alignment"
 msgstr "Lodrät justering av sidknapp"
 
-#: src/ui/classic/theme.h:185 src/ui/classic/theme.h:209
+#: src/ui/classic/theme.h:210 src/ui/classic/theme.h:234
 msgid "Background"
 msgstr "Bakgrund"
 
-#: src/ui/classic/theme.h:187 src/ui/classic/theme.h:211
+#: src/ui/classic/theme.h:212 src/ui/classic/theme.h:236
 msgid "Highlight Background"
 msgstr "Markeringsbakgrund"
 
-#: src/ui/classic/theme.h:189 src/ui/classic/theme.h:217
+#: src/ui/classic/theme.h:214 src/ui/classic/theme.h:242
 msgid "Margin around all content"
 msgstr "Marginal runt allt innehåll"
 
-#: src/ui/classic/theme.h:191 src/ui/classic/theme.h:219
+#: src/ui/classic/theme.h:216 src/ui/classic/theme.h:244
 msgid "Margin around text"
 msgstr "Marginal runt text"
 
-#: src/ui/classic/theme.h:192
+#: src/ui/classic/theme.h:217
 msgid "Prev Page Button"
 msgstr "Knapp för föregående sida"
 
-#: src/ui/classic/theme.h:193
+#: src/ui/classic/theme.h:218
 msgid "Next Page Button"
 msgstr "Knapp för nästa sida"
 
-#: src/ui/classic/theme.h:195
+#: src/ui/classic/theme.h:220
 msgid "Shadow Margin"
 msgstr "Skuggmarginal"
 
-#: src/ui/classic/theme.h:201
+#: src/ui/classic/theme.h:226
 msgid "Selected Item text color"
 msgstr "Textfärg för valt objekt"
 
-#: src/ui/classic/theme.h:203
+#: src/ui/classic/theme.h:228
 msgid "Spacing"
 msgstr "Mellanrum"
 
-#: src/ui/classic/theme.h:213
+#: src/ui/classic/theme.h:238
 msgid "Separator Background"
 msgstr "Avgränsarens bakgrund"
 
-#: src/ui/classic/theme.h:214
+#: src/ui/classic/theme.h:239
 msgid "Check box"
 msgstr "Kryssruta"
 
-#: src/ui/classic/theme.h:215
+#: src/ui/classic/theme.h:240
 msgid "Sub Menu"
 msgstr "Undermeny"
 
-#: src/ui/classic/theme.h:222
+#: src/ui/classic/theme.h:247
 msgid "Name"
 msgstr "Namn"
 
-#: src/ui/classic/theme.h:223
+#: src/ui/classic/theme.h:248
 msgid "Version"
 msgstr "Version"
 
-#: src/ui/classic/theme.h:224
+#: src/ui/classic/theme.h:249
 msgid "Author"
 msgstr "Upphovsperson"
 
-#: src/ui/classic/theme.h:226
+#: src/ui/classic/theme.h:251
 msgid "Description"
 msgstr "Beskrivning"
 
-#: src/ui/classic/theme.h:230
+#: src/ui/classic/theme.h:255
 msgid "Metadata"
 msgstr "Metadata"
 
-#: src/ui/classic/theme.h:232
+#: src/ui/classic/theme.h:258
 msgid "Supported image scale"
-msgstr ""
+msgstr "Bildskalning som stöds"
 
-#: src/ui/classic/theme.h:235
+#: src/ui/classic/theme.h:261
 msgid "Input Panel"
 msgstr "Inmatningspanel"
 
-#: src/ui/classic/theme.h:236
+#: src/ui/classic/theme.h:262
 msgid "Menu"
 msgstr "Meny"
 
-#: src/ui/classic/theme.h:238
+#: src/ui/classic/theme.h:264
 msgid "Accent Colors"
 msgstr "Accentfärger"
 
 #: src/ui/classic/xcbtraywindow.cpp:53
-#: src/modules/notificationitem/dbusmenu.cpp:244
+#: src/modules/notificationitem/dbusmenu.cpp:326
 msgid "Group"
 msgstr "Grupp"
 
 #: src/ui/classic/xcbtraywindow.cpp:55
-#: src/modules/notificationitem/dbusmenu.cpp:254
+#: src/modules/notificationitem/dbusmenu.cpp:336
 msgid "Input Method Settings"
 msgstr "Inställningar för inmatningsmetod"
 
 #: src/ui/classic/xcbtraywindow.cpp:56
-#: src/modules/notificationitem/dbusmenu.cpp:262
+#: src/modules/notificationitem/dbusmenu.cpp:344
 msgid "Restart"
 msgstr "Starta om"
 
 #: src/ui/classic/xcbtraywindow.cpp:57
-#: src/modules/notificationitem/dbusmenu.cpp:268
+#: src/modules/notificationitem/dbusmenu.cpp:350
 msgid "Exit"
 msgstr "Avsluta"
 
 #: src/ui/classic/classicui.h:117
 msgid "This is only effective when the tray icon is xembed."
-msgstr "Det här fungerar bara när systemfältsikonen använder xembed."
+msgstr "Det här fungerar bara när systembrickans ikon använder XEmbed."
 
 #: src/ui/classic/classicui.h:130
 msgid "Vertical Candidate List"
@@ -527,15 +527,15 @@ msgstr "Menytypsnitt"
 
 #: src/ui/classic/classicui.h:140
 msgid "Tray Font"
-msgstr "Typsnitt för systemfält"
+msgstr "Typsnitt för systembrickan"
 
 #: src/ui/classic/classicui.h:142
 msgid "Tray Label Outline Color"
-msgstr "Konturfärg för systemfältsetikett"
+msgstr "Konturfärg för systembrickans etikett"
 
 #: src/ui/classic/classicui.h:145
 msgid "Tray Label Text Color"
-msgstr "Textfärg för systemfältsetikett"
+msgstr "Textfärg för systembrickans etikett"
 
 #: src/ui/classic/classicui.h:146 src/ui/kimpanel/kimpanel.h:28
 msgid "Prefer Text Icon"
@@ -577,7 +577,7 @@ msgstr "Mörkt tema"
 
 #: src/ui/classic/classicui.h:176
 msgid "Follow system light/dark color scheme"
-msgstr "Följ systemets ljusa/mörka färgschema"
+msgstr "Följ systemets ljusa eller mörka färgschema"
 
 #: src/ui/classic/classicui.h:180
 msgid "Follow system accent color if it is supported by theme and desktop"
@@ -593,7 +593,7 @@ msgstr "Det här alternativet är alltid inaktiverat på XWayland."
 
 #: src/ui/classic/classicui.h:194
 msgid "Force font DPI on Wayland"
-msgstr "Tvinga typsnitts-DPI på Wayland"
+msgstr "Tvinga fram typsnitts-DPI på Wayland"
 
 #: src/ui/classic/classicui.h:198
 msgid ""
@@ -621,59 +621,59 @@ msgstr "KDE Plasma (experimentellt)"
 msgid "Not available"
 msgstr "Inte tillgänglig"
 
-#: src/lib/fcitx/inputmethodmanager.cpp:156 src/lib/fcitx/instance.cpp:392
+#: src/lib/fcitx/inputmethodmanager.cpp:156 src/lib/fcitx/instance.cpp:416
 #: src/ui/classic/themes/default/theme.conf.in:2
 msgid "Default"
 msgstr "Standard"
 
-#: src/lib/fcitx/instance.cpp:394
+#: src/lib/fcitx/instance.cpp:418
 #, c++-format
 msgid "Group {}"
 msgstr "Grupp {}"
 
-#: src/lib/fcitx/instance.cpp:440
+#: src/lib/fcitx/instance.cpp:464
 #, c++-format
 msgid "{0} ({1})"
 msgstr "{0} ({1})"
 
-#: src/lib/fcitx/instance.cpp:443
+#: src/lib/fcitx/instance.cpp:467
 #, c++-format
 msgid "{0} (Not available)"
 msgstr "{0} (inte tillgänglig)"
 
-#: src/lib/fcitx/instance.cpp:445
+#: src/lib/fcitx/instance.cpp:469
 msgid "(Not available)"
 msgstr "(inte tillgänglig)"
 
-#: src/lib/fcitx/instance.cpp:449
+#: src/lib/fcitx/instance.cpp:473
 #, c++-format
 msgid "Group {0}: {1}"
 msgstr "Grupp {0}: {1}"
 
-#: src/lib/fcitx/instance.cpp:486 src/lib/fcitx/instance.cpp:719
+#: src/lib/fcitx/instance.cpp:510 src/lib/fcitx/instance.cpp:743
 #: src/modules/xcb/xcbconnection.cpp:564
 msgid "Switch group"
 msgstr "Byt grupp"
 
-#: src/lib/fcitx/instance.cpp:487 src/modules/xcb/xcbconnection.cpp:565
+#: src/lib/fcitx/instance.cpp:511 src/modules/xcb/xcbconnection.cpp:565
 #, c++-format
 msgid "Switch group to {0}"
 msgstr "Byt grupp till {0}"
 
-#: src/lib/fcitx/instance.cpp:720
+#: src/lib/fcitx/instance.cpp:744
 #, c++-format
 msgid "Switched group to {0}"
 msgstr "Bytte grupp till {0}"
 
-#: src/lib/fcitx/instance.cpp:897
+#: src/lib/fcitx/instance.cpp:921
 msgid "Preedit"
 msgstr "Förredigering"
 
-#: src/lib/fcitx/instance.cpp:898
+#: src/lib/fcitx/instance.cpp:922
 msgid "Preedit enabled"
 msgstr "Förredigering aktiverad"
 
-#: src/lib/fcitx/instance.cpp:899
+#: src/lib/fcitx/instance.cpp:923
 msgid "Preedit disabled"
 msgstr "Förredigering inaktiverad"
 
@@ -695,8 +695,7 @@ msgstr "Växla inmatningsmetod"
 
 #: src/lib/fcitx/globalconfig.cpp:52
 msgid "Enumerate when holding modifier of Toggle key"
-msgstr ""
-"Bläddra när modifieringstangenten för växlingstangenten hålls nedtryckt"
+msgstr "Bläddra när växlingstangentens modifieringstangent hålls nedtryckt"
 
 #: src/lib/fcitx/globalconfig.cpp:55
 msgid ""
@@ -704,9 +703,8 @@ msgid ""
 "Control+Space for the first time, if Control is held, following key press of "
 "Space will enumerate the input method."
 msgstr ""
-"Om Control+Blanksteg är växlingstangenten kan inmatningsmetoden bläddras när "
-"du efter första trycket på Control+Blanksteg håller ned Control och trycker "
-"på Blanksteg igen."
+"Om Control+Blanksteg är växlingstangenten kan du bläddra mellan "
+"inmatningsmetoder genom att hålla ned Control och trycka på Blanksteg igen."
 
 #: src/lib/fcitx/globalconfig.cpp:62
 msgid "Activate Input Method"
@@ -718,7 +716,7 @@ msgstr "Inaktivera inmatningsmetod"
 
 #: src/lib/fcitx/globalconfig.cpp:78
 msgid "Consume redundant Activate/Deactivate key"
-msgstr ""
+msgstr "Fånga upp överflödig aktiverings- eller inaktiveringstangent"
 
 #: src/lib/fcitx/globalconfig.cpp:81
 msgid ""
@@ -727,6 +725,10 @@ msgid ""
 "instead of forwarding it to the application. Modifier only keys are never "
 "consumed."
 msgstr ""
+"När inmatningsmetoden redan är i det tillstånd som tangenten begär ändras "
+"inget när du trycker på en aktiverings- eller inaktiveringstangent. Fånga då "
+"upp tangenthändelsen i stället för att skicka den vidare till programmet. "
+"Tangenter som bara är modifierare fångas aldrig upp."
 
 #: src/lib/fcitx/globalconfig.cpp:90
 msgid "Temporarily Toggle Input Method"
@@ -920,12 +922,12 @@ msgstr "Höger Skift"
 #: src/lib/fcitx-utils/key.cpp:43
 msgctxt "Key name"
 msgid "Left Control"
-msgstr "Vänster Control"
+msgstr "Vänster Ctrl"
 
 #: src/lib/fcitx-utils/key.cpp:44
 msgctxt "Key name"
 msgid "Right Control"
-msgstr "Höger Control"
+msgstr "Höger Ctrl"
 
 #: src/lib/fcitx-utils/key.cpp:45
 msgctxt "Key name"
@@ -950,7 +952,7 @@ msgstr "Höger Hyper"
 #: src/lib/fcitx-utils/key.cpp:49
 msgctxt "Key name"
 msgid "Space"
-msgstr "Mellanslag"
+msgstr "Blanksteg"
 
 #: src/lib/fcitx-utils/key.cpp:50
 msgctxt "Key name"
@@ -1305,7 +1307,7 @@ msgstr "Öppna URL"
 #: src/lib/fcitx-utils/key.cpp:120
 msgctxt "Key name"
 msgid "Launch Mail"
-msgstr "Starta e-post"
+msgstr "Starta e-postprogrammet"
 
 #: src/lib/fcitx-utils/key.cpp:121
 msgctxt "Key name"
@@ -1405,12 +1407,12 @@ msgstr "Slå på/av tangentbordsbelysning"
 #: src/lib/fcitx-utils/key.cpp:141
 msgctxt "Key name"
 msgid "Keyboard Brightness Up"
-msgstr "Öka tangentbordets ljusstyrka"
+msgstr "Öka tangentbordsbelysningens ljusstyrka"
 
 #: src/lib/fcitx-utils/key.cpp:143
 msgctxt "Key name"
 msgid "Keyboard Brightness Down"
-msgstr "Minska tangentbordets ljusstyrka"
+msgstr "Minska tangentbordsbelysningens ljusstyrka"
 
 #: src/lib/fcitx-utils/key.cpp:144
 msgctxt "Key name"
@@ -1805,7 +1807,7 @@ msgstr "Tid"
 #: src/lib/fcitx-utils/key.cpp:222
 msgctxt "Key name"
 msgid "Hibernate"
-msgstr "Viloläge"
+msgstr "Viloläge (hibernering)"
 
 #: src/lib/fcitx-utils/key.cpp:223
 msgctxt "Key name"
@@ -1825,7 +1827,7 @@ msgstr "Stäng av"
 #: src/lib/fcitx-utils/key.cpp:226
 msgctxt "Key name"
 msgid "Suspend"
-msgstr "Viloläge"
+msgstr "Strömsparläge"
 
 #: src/lib/fcitx-utils/key.cpp:227
 msgctxt "Key name"
@@ -2070,7 +2072,7 @@ msgstr "Kör"
 #: src/lib/fcitx-utils/key.cpp:275
 msgctxt "Key name"
 msgid "Touchpad Toggle"
-msgstr "Växla pekplatta"
+msgstr "Växla pekplattan"
 
 #: src/lib/fcitx-utils/key.cpp:276
 msgctxt "Key name"
@@ -2133,9 +2135,10 @@ msgid ""
 "zwp_virtual_keyboard_v1 on activate and deactivate. This may workaround some "
 "bug in certain Compositor, including Sway<=1.9, RiverWM<=0.3.0."
 msgstr ""
-"Om alternativet är aktiverat skapas eller tas inte zwp_virtual_keyboard_v1 "
-"bort när zwp_input_method_v2 aktiveras och inaktiveras. Detta kan kringgå "
-"vissa fel i vissa kompositorer, däribland Sway<=1.9 och RiverWM<=0.3.0."
+"Om alternativet är aktiverat skapas och förstörs inte "
+"zwp_virtual_keyboard_v1 när zwp_input_method_v2 aktiveras och inaktiveras. "
+"Detta kan kringgå vissa fel i vissa kompositorer, däribland Sway<=1.9 och "
+"RiverWM<=0.3.0."
 
 #: src/frontend/xim/xim.h:32
 msgid "Use On The Spot Style (Needs restarting)"
@@ -2238,26 +2241,26 @@ msgid "For more details see https://fcitx-im.org/wiki/Using_Fcitx_5_on_Wayland"
 msgstr ""
 "Mer information finns på https://fcitx-im.org/wiki/Using_Fcitx_5_on_Wayland"
 
-#: src/modules/imselector/imselector.h:32
+#: src/modules/imselector/imselector.h:33
 #: src/modules/quickphrase/quickphrase.h:38 src/modules/unicode/unicode.h:28
 #: src/modules/clipboard/clipboard.h:50
 msgid "Trigger Key"
 msgstr "Aktiveringstangent"
 
-#: src/modules/imselector/imselector.h:38
+#: src/modules/imselector/imselector.h:39
 msgid "Trigger Key for only current input context"
 msgstr "Aktiveringstangent endast för aktuellt inmatningssammanhang"
 
-#: src/modules/imselector/imselector.h:44
+#: src/modules/imselector/imselector.h:45
 msgid "Hotkey for switching to the N-th input method"
 msgstr "Snabbtangent för att växla till den n:te inmatningsmetoden"
 
-#: src/modules/imselector/imselector.h:49
-#: src/modules/imselector/imselector.h:59
+#: src/modules/imselector/imselector.h:50
+#: src/modules/imselector/imselector.h:60
 msgid "The n-th hotkey in the list selects the n-th input method."
 msgstr "Den n:te snabbtangenten i listan väljer den n:te inmatningsmetoden."
 
-#: src/modules/imselector/imselector.h:53
+#: src/modules/imselector/imselector.h:54
 msgid ""
 "Hotkey for switching to the N-th input method for only current input context"
 msgstr ""
@@ -2312,46 +2315,46 @@ msgstr "Enchant"
 msgid "Backends"
 msgstr "Bakändar"
 
-#: src/modules/unicode/charselectdata.cpp:201
+#: src/modules/unicode/charselectdata.cpp:222
 #, c++-format
 msgid "CJK UNIFIED IDEOGRAPH-{0:X}"
 msgstr "CJK UNIFIED IDEOGRAPH-{0:X}"
 
-#: src/modules/unicode/charselectdata.cpp:217
+#: src/modules/unicode/charselectdata.cpp:238
 #, c++-format
 msgid "HANGUL SYLLABLE {0}{1}{2}"
 msgstr "HANGUL SYLLABLE {0}{1}{2}"
 
-#: src/modules/unicode/charselectdata.cpp:220
+#: src/modules/unicode/charselectdata.cpp:241
 msgid "<Non Private Use High Surrogate>"
 msgstr "<Non Private Use High Surrogate>"
 
-#: src/modules/unicode/charselectdata.cpp:222
+#: src/modules/unicode/charselectdata.cpp:243
 msgid "<Private Use High Surrogate>"
 msgstr "<Private Use High Surrogate>"
 
-#: src/modules/unicode/charselectdata.cpp:224
+#: src/modules/unicode/charselectdata.cpp:245
 msgid "<Low Surrogate>"
 msgstr "<Low Surrogate>"
 
-#: src/modules/unicode/charselectdata.cpp:226
+#: src/modules/unicode/charselectdata.cpp:247
 msgid "<Private Use>"
 msgstr "<Private Use>"
 
-#: src/modules/unicode/charselectdata.cpp:229
+#: src/modules/unicode/charselectdata.cpp:250
 #, c++-format
 msgid "TANGUT IDEOGRAPH-{0:X}"
 msgstr "TANGUT IDEOGRAPH-{0:X}"
 
-#: src/modules/unicode/charselectdata.cpp:232
+#: src/modules/unicode/charselectdata.cpp:252
 msgid "<Plane 15 Private Use>"
 msgstr "<Plan 15 för privat användning>"
 
-#: src/modules/unicode/charselectdata.cpp:234
+#: src/modules/unicode/charselectdata.cpp:254
 msgid "<Plane 16 Private Use>"
 msgstr "<Plan 16 för privat användning>"
 
-#: src/modules/unicode/charselectdata.cpp:264
+#: src/modules/unicode/charselectdata.cpp:274
 msgid "<not assigned>"
 msgstr "<ej tilldelad>"
 
@@ -2426,8 +2429,8 @@ msgid ""
 "This allows XWayland to automatically terminate on compositors that launch "
 "XWayland on demand."
 msgstr ""
-"Detta gör att XWayland kan avslutas automatiskt i fönsterhanterare som "
-"startar XWayland vid behov."
+"Detta gör att XWayland kan avslutas automatiskt i kompositorer som startar "
+"XWayland vid behov."
 
 #: src/modules/xcb/xcbmodule.h:60
 msgid "Allow Overriding System XKB Settings"
@@ -2435,11 +2438,11 @@ msgstr "Tillåt åsidosättning av systemets XKB-inställningar"
 
 #: src/modules/xcb/xcbmodule.h:64
 msgid "Always set layout to be only group layout"
-msgstr "Ange alltid layout till endast grupplayout"
+msgstr "Använd alltid enbart gruppens layout"
 
 #: src/modules/xcb/xcbmodule.h:70
 msgid "Set client disconnect mode to terminate (Need Restart)"
-msgstr "Ange frånkopplingsläge för klient till avsluta (kräver omstart)"
+msgstr "Avsluta när klienten kopplas från (kräver omstart)"
 
 #: data/fcitx5-configtool.desktop.in.in:2
 msgid "Fcitx 5 Configuration"
@@ -2473,15 +2476,15 @@ msgstr "Klassiskt användargränssnitt"
 
 #: src/ui/classic/themes/default-dark/theme-dark.conf.in:2
 msgid "Default Dark"
-msgstr "Standardmörk"
+msgstr "Mörkt standardtema"
 
 #: src/ui/virtualkeyboard/virtualkeyboard.conf.in.in:2
 msgid "DBus Virtual Keyboard"
-msgstr "Virtuellt DBus-tangentbord"
+msgstr "Virtuellt D-Bus-tangentbord"
 
 #: src/ui/virtualkeyboard/virtualkeyboard.conf.in.in:3
 msgid "A virtual keyboard backend based on DBus"
-msgstr "Bakände för virtuellt tangentbord baserad på DBus"
+msgstr "Bakände för virtuellt tangentbord baserad på D-Bus"
 
 #: src/ui/kimpanel/kimpanel.conf.in.in:2
 msgid "KDE Input Method Panel"
@@ -2505,7 +2508,7 @@ msgstr "X Input Method-gränssnitt"
 
 #: src/frontend/dbusfrontend/dbusfrontend.conf.in.in:2
 msgid "DBus Frontend"
-msgstr "DBus-gränssnitt"
+msgstr "D-Bus-gränssnitt"
 
 #: src/modules/notificationitem/notificationitem.conf.in.in:2
 msgid "Status Notifier"
@@ -2513,7 +2516,7 @@ msgstr "Statusnotifierare"
 
 #: src/modules/notificationitem/notificationitem.conf.in.in:3
 msgid "DBus based new Freedesktop.org tray icon"
-msgstr "Ny Freedesktop.org-brickikon baserad på DBus"
+msgstr "Ny D-Bus-baserad brickikon för Freedesktop.org"
 
 #: src/modules/wayland/wayland.conf.in.in:2
 msgid "Wayland"
@@ -2704,15 +2707,15 @@ msgstr "Tangentbordslayout:"
 
 #: data/fcitx5-diagnose.sh:851
 msgid "Locale:"
-msgstr "Språkmiljö:"
+msgstr "Lokalinställning:"
 
 #: data/fcitx5-diagnose.sh:854
 msgid "All locales:"
-msgstr "Alla språkmiljöer:"
+msgstr "Alla lokalinställningar:"
 
 #: data/fcitx5-diagnose.sh:856
 msgid "Current locale:"
-msgstr "Aktuell språkmiljö:"
+msgstr "Aktuell lokalinställning:"
 
 #: data/fcitx5-diagnose.sh:860
 msgid "Error occurs when running ${1}. Please check your locale settings."
@@ -2860,7 +2863,7 @@ msgstr "${1} fungerar korrekt."
 
 #: data/fcitx5-diagnose.sh:983
 msgid "DBus interface:"
-msgstr "DBus-gränssnitt:"
+msgstr "D-Bus-gränssnitt:"
 
 #: data/fcitx5-diagnose.sh:986
 msgid "Using ${1} to check dbus."
@@ -2884,7 +2887,7 @@ msgstr "Det går inte att hitta PID för ägaren till DBus-namnet ${1}."
 
 #: data/fcitx5-diagnose.sh:1007
 msgid "Debug information from dbus:"
-msgstr "Felsökningsinformation från DBus:"
+msgstr "Felsökningsinformation från D-Bus:"
 
 #: data/fcitx5-diagnose.sh:1011
 msgid "Unable to find a program to check dbus."
@@ -3194,8 +3197,8 @@ msgid ""
 "publicly."
 msgstr ""
 "Informationen kan vara till hjälp för utvecklare vid felsökning, men "
-"kontrollera den noga och ta bort sådant som behövs innan du publicerar den "
-"öppet på nätet."
+"kontrollera den noga och ta bort känsliga uppgifter innan du publicerar den "
+"på nätet."
 
 #: data/fcitx5-configtool.sh:138
 msgid ""
